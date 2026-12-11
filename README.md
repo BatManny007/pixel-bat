@@ -30,3 +30,7 @@ claude plugin install pixel-bat --marketplace BatManny007/pixel-bat
 ## Privacy
 
 The mod makes no network requests and reads no files. It only notices when you send a message and when a reply finishes, so it knows when to wake up.
+
+## License
+
+[MIT](LICENSE)

@@ -1,0 +1,9 @@
+{
+  "name": "pixel-bat",
+  "version": "0.4.0",
+  "description": "A pixel bat by the message box: flaps while Claude works, sleeps once you have been away, and does tricks on a click",
+  "author": {
+    "name": "BatManny007"
+  },
+  "types": "./types/index.d.ts"
+}
